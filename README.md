@@ -7,8 +7,8 @@ From May 2025 to September 2026 I worked on SmartTix, an internal product at Geo
 ## Projects
 
 - **[Lineform](https://github.com/remersong/lineform)**: a place to build, run and share small apps, with web, iPhone and Mac clients. It runs untrusted code in sandboxes on Cloudflare Workers. [Try it](https://lineform.remersong.workers.dev).
-- **[Brainwrite](https://brainwrite.io)**: real-time group brainstorming, built by a team of three. I did the backend, CI/CD and hosting, and a lot of the frontend.
-- **[Vesid Fighter](https://github.com/PoisonBerries/VesidFighter)**: a 3D browser fighting game with rollback netcode, made with a friend.
+- **[Brainwrite](https://github.com/VSD-Inc/Brainwrite)**: real-time group brainstorming, built by a team of three. I did the backend, CI/CD and hosting, and a lot of the frontend. [Try it](https://brainwrite.io).
+- **[Fish Bowl Sessions](https://fishbowl.remersong.workers.dev)**: the site for a series of live sets filmed outdoors, with an admin for adding sessions. React and a Cloudflare Worker.
 - **[Name finder](https://github.com/remersong/namefinder)**: generates product names and checks whether they're available. Python, no dependencies.
 - **[Trent of the Day](https://github.com/remersong/trent-of-the-day)**: a Roku channel that finds a Trent. Every day.
 
